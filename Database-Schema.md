@@ -1,1 +1,1 @@
-Database
+![Database Schema](https://raw.githubusercontent.com/wiki/lanit-summer/cleangames/Images/CleanGamesDatabase.png)
